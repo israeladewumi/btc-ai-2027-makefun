@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One bold, checkable 2027 prediction naming Bitcoin and AI together.
 const entryParts = [
-  "In 2027 an AI treasury will hold a large amount of BTC ",
+  "By 31 Dec 2027, an AI treasury with no human signer ",
   "and Bitcoin will trade much higher.",
 ];
 const entry = entryParts.join("");
